@@ -1,0 +1,81 @@
+/*==================================
+        NEWS
+===================================*/
+.news-section{
+    background:#f8fbff;
+}
+
+.announcement-card{
+    background:#fff;
+    border-radius:24px;
+    overflow:hidden;
+    border:1px solid #eef2f7;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    transition:.35s;
+    height:100%;
+}
+
+.announcement-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 45px rgba(13,110,253,.12);
+}
+
+.news-badge{
+    display:inline-block;
+    padding:8px 16px;
+    border-radius:30px;
+    background:#eaf2ff;
+    color:var(--primary);
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:18px;
+}
+
+.announcement-image{
+    width:100%;
+    display:block;
+    transition:.4s;
+}
+
+.announcement-card:hover .announcement-image{
+     transform:scale(1.05);
+    filter:brightness(.75);
+}
+.announcement-overlay{
+    position:absolute;
+    inset:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    background:linear-gradient(
+        rgba(13,110,253,.15),
+        rgba(13,110,253,.92)
+    );
+    color:#fff;
+    opacity:0;
+    transition:.35s;
+}
+
+.announcement-overlay i{
+    font-size:42px;
+    margin-bottom:15px;
+    transform:translateY(15px);
+    transition:.35s;
+}
+
+.announcement-overlay span{
+    font-size:20px;
+    font-weight:600;
+    transform:translateY(15px);
+    transition:.35s;
+}
+
+.announcement-card:hover .announcement-overlay{
+    opacity:1;
+}
+
+.announcement-card:hover .announcement-overlay i,
+.announcement-card:hover .announcement-overlay span{
+    transform:translateY(0);
+}

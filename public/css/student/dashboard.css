@@ -1,0 +1,273 @@
+/* statistics */
+.student-card{
+    background:#fff;
+    border-radius:18px;
+    padding:28px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(0,0,0,.06);
+    transition:.35s;
+    border-left:5px solid transparent;
+    height:100%;
+}
+
+.student-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 18px 40px rgba(13,110,253,.18);
+}
+
+.student-card small{
+    color:#64748b;
+    font-weight:600;
+    letter-spacing:.4px;
+}
+
+.student-card h5{
+    margin-top:12px;
+    font-size:1.2rem;
+    font-weight:700;
+    color:#0f172a;
+}
+
+.card-icon{
+    width:65px;
+    height:65px;
+    border-radius:16px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:28px;
+    margin-bottom:18px;
+    color:#fff;
+}
+
+.program-card{
+    border-color:#0d6efd;
+}
+
+.program-card .card-icon{
+    background:linear-gradient(135deg,#0d6efd,#4f9bff);
+}
+
+.status-card{
+    border-color:#198754;
+}
+
+.status-card .card-icon{
+    background:linear-gradient(135deg,#198754,#43d67d);
+}
+
+.app-card{
+    border-color:#fd7e14;
+}
+
+.app-card .card-icon{
+    background:linear-gradient(135deg,#fd7e14,#ffb347);
+}
+
+.date-card{
+    border-color:#6f42c1;
+}
+
+.date-card .card-icon{
+    background:linear-gradient(135deg,#6f42c1,#9b6dff);
+}
+
+/*=============================
+        QUICK ACTIONS
+==============================*/
+
+.quick-btn{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:12px;
+
+    background:#f8fafc;
+
+    border:1px solid #e2e8f0;
+
+    border-radius:14px;
+
+    padding:16px 20px;
+
+    text-decoration:none;
+
+    color:#1e293b;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.quick-btn:hover{
+
+    background:#0095e4;
+
+    color:#fff;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(13,110,253,.20);
+
+}
+
+.quick-btn i{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:10px;
+
+    background:rgba(13,110,253,.12);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#0095e4;
+
+    transition:.3s;
+
+    font-size:18px;
+
+}
+
+.quick-btn:hover i{
+
+    background:#fff;
+
+    color:#0095e4;
+
+}
+
+.quick-btn span{
+
+    white-space:nowrap;
+
+}
+
+/* latest news and student overview */
+.dashboard-box{
+    background:#fff;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    height:100%;
+    transition:.35s;
+}
+
+.dashboard-box:hover{
+    transform:translateY(-5px);
+    box-shadow:0 18px 40px rgba(13,110,253,.12);
+}
+
+.dashboard-title{
+    font-size:1.2rem;
+    font-weight:700;
+    margin-bottom:25px;
+    display:flex;
+    align-items:center;
+}
+
+/*============================*/
+
+.announcement-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:16px 0;
+
+    border-bottom:1px solid #edf2f7;
+
+}
+
+.announcement-item:last-child{
+
+    border-bottom:none;
+
+}
+
+.announcement-item h6{
+
+    margin-bottom:6px;
+
+    font-weight:600;
+
+}
+
+.announcement-item small{
+
+    color:#64748b;
+
+}
+
+/*============================*/
+
+.overview-item{
+
+    display:flex;
+
+    align-items:center;
+
+    margin-bottom:20px;
+
+}
+
+.overview-item:last-child{
+
+    margin-bottom:0;
+
+}
+
+.overview-item i{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:12px;
+
+    background:linear-gradient(135deg,#0d6efd,#4e9eff);
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    margin-right:15px;
+
+    font-size:20px;
+
+}
+
+.overview-item small{
+
+    display:block;
+
+    color:#64748b;
+
+}
+
+.overview-item h6{
+
+    margin:3px 0 0;
+
+    font-weight:700;
+
+}
